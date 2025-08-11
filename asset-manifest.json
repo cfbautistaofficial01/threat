@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/threat/static/css/main.a5c067c0.css",
+    "main.js": "/threat/static/js/main.0b2f60cf.js",
+    "static/js/453.a3df6e50.chunk.js": "/threat/static/js/453.a3df6e50.chunk.js",
+    "index.html": "/threat/index.html",
+    "main.a5c067c0.css.map": "/threat/static/css/main.a5c067c0.css.map",
+    "main.0b2f60cf.js.map": "/threat/static/js/main.0b2f60cf.js.map",
+    "453.a3df6e50.chunk.js.map": "/threat/static/js/453.a3df6e50.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a5c067c0.css",
+    "static/js/main.0b2f60cf.js"
+  ]
+}
